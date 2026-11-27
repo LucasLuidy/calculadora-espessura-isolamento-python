@@ -11,8 +11,8 @@ O programa usa a temperatura do ar e a umidade relativa para estimar o ponto de 
 Com o **Python 3** instalado, execute os comandos abaixo. O programa usa apenas a biblioteca padrão do Python.
 
 ```js
-git clone https://github.com/LucasLuidy/IFNMG-Calculadora-de-Espessura-de-Material-Isolante.git
-cd IFNMG-Calculadora-de-Espessura-de-Material-Isolante
+git clone https://github.com/LucasLuidy/calculadora-espessura-isolamento-python.git
+cd calculadora-espessura-isolamento-python
 python3 main.py
 ```
 | Dado | Unidade | Exemplo |
