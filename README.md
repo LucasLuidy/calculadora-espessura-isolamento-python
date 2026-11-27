@@ -11,9 +11,9 @@ O programa usa a temperatura do ar e a umidade relativa para estimar o ponto de 
 Com o **Python 3** instalado, execute os comandos abaixo. O programa usa apenas a biblioteca padrão do Python.
 
 ```js
-git clone https://github.com/LucasLuidy/calculadora-espessura-isolamento-python.git
-cd calculadora-espessura-isolamento-python
-python3 main.py
+  git clone https://github.com/LucasLuidy/calculadora-espessura-isolamento-python.git
+  cd calculadora-espessura-isolamento-python
+  python3 main.py
 ```
 | Dado | Unidade | Exemplo |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ python3 main.py
 Para esses valores, a saída é:
 
 ```js
-Espessura do material isolante: 3.81 mm
+  Espessura do material isolante: 3.81 mm
 ```
 
 ### Limites do cálculo
